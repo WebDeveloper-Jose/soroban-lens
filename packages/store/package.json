@@ -12,7 +12,8 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test": "npm run build && node --test test/*.test.js"
+    "test": "npm run build && node --test test/*.test.js",
+    "bench:count-cache": "npm run build && node bench/count-cache.bench.js"
   },
   "dependencies": { "@stellar/stellar-sdk": "^17.1.0" },
   "devDependencies": { "typescript": "^7.0.2", "@types/node": "^26.5.1" }
